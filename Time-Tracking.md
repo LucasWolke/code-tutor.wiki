@@ -12,5 +12,6 @@
 | 14.04    | Research ai pipeline                                    | 2     |
 | 14-15.04 | Implement sandbox + ai chat in ide, refactor frontend   | 8     |
 | 16.04    | Meeting, discuss progress, ai pipeline, logging         | 1     |
+| 23.04    | Create monorepo, update readme/architecture diagram     | 3     |
 
-**Total hours: 41**
+**Total hours: 44**
