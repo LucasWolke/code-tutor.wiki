@@ -13,5 +13,7 @@
 | 14-15.04 | Implement sandbox + ai chat in ide, refactor frontend   | 8     |
 | 16.04    | Meeting, discuss progress, ai pipeline, logging         | 1     |
 | 23.04    | Create monorepo, update readme/architecture diagram     | 3     |
+| 24-25.04 | Research llm chains/workflows, LangChain                | 3     |
+| 25.04    | Implement workflow with LangChain                       | 3     |
 
-**Total hours: 44**
+**Total hours: 50**
