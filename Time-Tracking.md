@@ -14,6 +14,8 @@
 | 16.04    | Meeting, discuss progress, ai pipeline, logging         | 1     |
 | 23.04    | Create monorepo, update readme/architecture diagram     | 3     |
 | 24-25.04 | Research llm chains/workflows, LangChain                | 3     |
-| 25.04    | Implement workflow with LangChain                       | 3     |
+| 25.04    | Implement wip workflow with LangChain                   | 3     |
+| 26-27.04 | Fully implement workflow, research prompt engineering   | 9     |
 
-**Total hours: 50**
+
+**Total hours: 59**
