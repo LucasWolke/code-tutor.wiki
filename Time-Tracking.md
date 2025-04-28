@@ -16,6 +16,6 @@
 | 24-25.04 | Research llm chains/workflows, LangChain                | 3     |
 | 25.04    | Implement wip workflow with LangChain                   | 3     |
 | 26-27.04 | Fully implement workflow, research prompt engineering   | 9     |
+| 28.04    | Update llm workflow documentation + additional research | 2     |
 
-
-**Total hours: 59**
+**Total hours: 61**
