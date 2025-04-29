@@ -11,9 +11,9 @@
   - Code execution environment
 - [x] Build a prototype to test techstack
 - [x] Create basic concept based on research
-- [ ] Implement and test the AI pipeline
-- [ ] Update documentation (README, UML Diagrams)
-- [ ] Research deployment options (Scalability + How to host containerized backend, Kubernetes?)
+- [x] Implement and research the AI pipeline
+- [x] Update documentation (README, UML Diagrams)
+- [x] Research deployment options (Scalability + How to host containerized backend, Kubernetes?)
 - [ ] Research logging (educational data mining) -> think about how to test the app (with tutors?)
 
 - [] Update UI/UX
