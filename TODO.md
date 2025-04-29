@@ -16,4 +16,4 @@
 - [x] Research deployment options (Scalability + How to host containerized backend, Kubernetes?)
 - [ ] Research logging (educational data mining) -> think about how to test the app (with tutors?)
 
-- [] Update UI/UX
+- [ ] Update UI/UX
