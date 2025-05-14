@@ -10,8 +10,6 @@
 
 Tutors should replicate typical student behavior and explore common use cases.
 
-### Key Tasks
-
 - **Ask Common Student Questions**  
   Think of questions you often hear from students and ask those to the AI. Examples:
   - Help in understanding the problem
