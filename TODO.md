@@ -14,6 +14,13 @@
 - [x] Implement and research the AI pipeline
 - [x] Update documentation (README, UML Diagrams)
 - [x] Research deployment options (Scalability + How to host containerized backend, Kubernetes?)
-- [ ] Research logging (educational data mining) -> think about how to test the app (with tutors?)
+- [x] LLM Model selection
+- [x] Think about how to test the app (with tutors?)
+- [x] Add markdown problem description and explain error button
+- [x] Update UI/UX
+- [ ] Research logging (educational data mining)
+- [ ] Update prompts and make sure they are correctly sent (context + system message)
+- [ ] Update Docs (easier to understand)
 
-- [ ] Update UI/UX
+- [ ] Run test cases?
+- [ ] Problem selection/Feedback after completion?
