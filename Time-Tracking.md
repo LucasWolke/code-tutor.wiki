@@ -18,7 +18,7 @@
 | 26-27.04 | Fully implement workflow, research prompt engineering   | 9     |
 | 28.04    | Update llm workflow documentation + additional research | 2     |
 | 29.04    | Preparation and meeting about progress                  | 3     |
-| 03.05    | Plan next steps and tutor meeting                       | 3     |
+| 03.05    | Plan next steps and plan tutor meeting                  | 3     |
 | 07-10.05 | Rewrite backend java sandbox to spin up new container   | 7     | 
 | 11-12.05 | Refactor code, add settings for theme and model         | 5     |
 | 12-13.05 | Update Terminal, add explain code button                | 3     |
