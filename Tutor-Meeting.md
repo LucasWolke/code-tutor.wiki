@@ -18,6 +18,7 @@ Tutors should replicate typical student behavior and explore common use cases.
   - Syntax or logic questions
 
 - **Test Different Levels**  
+  (The AI Tutor responds on different levels - based on the students needs)
   - Does the tutor respond with the correct level?
   - Are the levels meaningful and helpful?
 
@@ -25,15 +26,9 @@ Tutors should replicate typical student behavior and explore common use cases.
   - Does the tutor respond with too much help like code snippets?
 
 - **Evaluate UI/UX**  
+  - Is it intuitive?
   - Does it look good?
-  - Does writing code/asking questions in it feel engaging and fun?
+  - Does writing code/asking questions feel engaging and fun?
 
-- **Comment on System Design**  
-  Short feedback on my Implementation, ideas on how to improve it.
-
-## Collecting Feedback
-
-Feedback will be collected through:
-- A short Google Form?
-- Optional follow-up conversations
-- Live notes during testing?
+- **Comment on System Design**
+  Short feedback on my implementation, ideas on how to improve it.
