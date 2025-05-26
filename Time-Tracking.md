@@ -24,8 +24,8 @@
 | 12-13.05 | Update Terminal, add explain code button                | 3     |
 | 13-14.05 | Add markdown view, UI overhaul                          | 7     |
 | 14.05    | Work on new improved prompts                            | 1     |
-| 14.05    | Try/struggle to deploy backend, search alternatives     | 19    |
-| 14.05    | Prepare for tutor meeting, deploy on vercel and fix bugs| 4     |
+| 14-18.05 | Try/struggle to deploy backend, search alternatives     | 19    |
+| 19-20.05 | Prepare for tutor meeting, deploy on vercel and fix bugs| 4     |
 | 21.05    | Tutor meeting, get feedback and new insights            | 3     |
 
 **Total hours: 116**
