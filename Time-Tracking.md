@@ -26,6 +26,10 @@
 | 14.05    | Work on new improved prompts                            | 1     |
 | 14-18.05 | Try/struggle to deploy backend, search alternatives     | 19    |
 | 19-20.05 | Prepare for tutor meeting, deploy on vercel and fix bugs| 4     |
-| 21.05    | Tutor meeting, get feedback and new insights            | 3     |
+| 21.05    | Tutor meeting, get feedback and new insights + retro    | 4     |
+| 26.05    | Writeup for meeting, plan next steps, test python/ts    | 3     |
+| 30-01.06 | Research new backend solution, get piston to work       | 4     |
+| 01-02.05 | Update code execution serverside, add test cases        | 5     |
+| 03.05    | Add 2 new tutor levels, add markdown support to chat    | 3     |
 
-**Total hours: 116**
+**Total hours: 132**
