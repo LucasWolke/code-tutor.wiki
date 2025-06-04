@@ -22,5 +22,5 @@
 - [ ] Update prompts and make sure they are correctly sent (context + system message)
 - [ ] Update Docs (easier to understand)
 
-- [ ] Run test cases?
-- [ ] Problem selection/Feedback after completion?
+- [x] Run test cases
+- [x] Problem selection/Feedback after completion?
