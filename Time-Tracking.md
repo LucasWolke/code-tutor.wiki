@@ -29,7 +29,12 @@
 | 21.05    | Tutor meeting, get feedback and new insights + retro    | 4     |
 | 26.05    | Writeup for meeting, plan next steps, test python/ts    | 3     |
 | 30-01.06 | Research new backend solution, get piston to work       | 4     |
-| 01-02.05 | Update code execution serverside, add test cases        | 5     |
-| 03.05    | Add 2 new tutor levels, add markdown support to chat    | 3     |
+| 01-02.06 | Update code execution serverside, add test cases        | 5     |
+| 03.06    | Add 2 new tutor levels, add markdown support to chat    | 3     |
+| 04.06    | Meeting, discuss tutor m., test cases, final changes    | 1     |
+| 12-14.06 | Fix langchain LLM integration                           | 4     |
+| 16-19.06 | Research JUnit + Judge0, update test execution          | 3     |
+| 10-20.06 | Big refactor, simplify and clean up code                | 8     |
 
-**Total hours: 132**
+
+**Total hours: 148**
