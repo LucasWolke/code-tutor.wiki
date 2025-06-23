@@ -1,9 +1,50 @@
 # Architecture
 
 This diagram outlines the simplified architecture of the Code Tutor application.
-![Code Tutor Architecture](https://github.com/user-attachments/assets/7eddeda0-51b6-4539-b6a5-5a19d13cf91e)
+![Code Tutor Architecture](https://github.com/user-attachments/assets/d5d40970-5163-410f-8e6c-2fd92ca0e1c5)
 
-[PlantUML Link](https://editor.plantuml.com/uml/ZLHBZzem4Bv7odyOSMbG2xcl4DfT7YehjaM4LGyh3gup0jF4Zco7PLNjV-_O40W4sbuWSkQR-HxZt1lBj2tp31uqNmkBt9OQOIZOIhCy3Aom6S90fGYBqYeDdRF2C0W3dgaoXTQZLcy6TGj-Xm50mVWlja9eZRMI5cKAqJVSsUx6j0yL0A-ZLBYMqREIZAlsyd2yG9qBoJ9ucLH73nCOh9cjdymc4CMi434JyGebQcQnlOHURwvAY_2LoJH3tU-x-eym-71KZwmUwS6HIb1l1KTpoTeB7ksGbrOeMPMH1ZhVQ-Zr1YIC2Ubc71NjMQ47ub7G4zioyZ0l136AvwKa44GREkMn-zqNUeOr3bCcLwLxSjC9S4a2FiFJS07Jv2QR7_WpKIJKmaohtJinswGsC-UyfiaCeX7FH66mQdZYSsxRQ6THksGkV7kTJf-1j2yFW4ymnumvwyoQ-eP18sheTFeDk-0EPj-J1KHaaT-vDY4lQppmtuvIhtr-Q81JA-hq7w1kzoghETAoImF6fhHSCVsXrbUuUNXzVGax5AR8sBi1GXQbTVRSSEDcNDJbz2voWOsHkUjdd46tORsJLrTJfhvZfT-OJeqloD4OojbKNbq7UP4D1NTk-bQaP7TA7m-fZ1NSV27lyo93lmg0bdUz_jfrhYz2ypPN2v6uoqe3yiAUTg9PxdjLk-ZKqSIrNu2A186FxsjXNvjSXKus5yGU_p9ttwacgXRx2Hu6zoI3lhLXy0S0)
+
+[PlantUML Link](https://editor.plantuml.com/uml/RLN1RXCn4BsljFymsajRYL312LK8DQqI4PH0f3JY01nSUv8rsTYBxKqQ45B_0IxyNh-4cVKcsQJffLlFc_6yDy_JQn-42zMoWFTwddU6kC82kaxcEg0CbSCqEOEfHx0kv7PkZIYWq0Oz2AF0b_4xM10hgnKeBI96EkjznwxG-JJn2srAuSIoJWsRiYdNZcnBFGjqdRFhlZLXedyYl7hTZacxBAr14yP2AMtcyAOTDLRXoK0fv4BCsx4q2JeK2BUK0dTLi0wU7l_0H2-fhPb6TQH9cWZ985B6WV0mvQCpolaBGx4Xqa2woWNbaG91Ir4K6rXf0RbM2WsijIEk34yJRXEo6sB9nQQ3h-Ry8pw4bz_zHLRN7i2lD84zMSX6fB6qq5EQcgX1yVC8TfkB00CJqCs4n1h7HzF14UuEtLBJr3A8FuJR7Zt3ZfszBt098-4MogvDAwS9SSflrYCIwuu7C457Eko9mKs_7ydHnpDsbwBKbv8QpPh2tL9ptwTW-82o2f4RmNhqPtDxCsHImJgiEz0IVHI1Juvl7MiVhA4UQm_qwhhQcejiHwy676Lz42i1mybuJt4epBpYY_ies2pD50dJD2OBMod8UWyq5tugm-48IAI86ewYaxHPQQz9JYZ4nbO1vfLMyQKj44i8EKQBqKCizDoWIXCo2a3dIxJOjyux5ZTDME63KsP_udXtDRkoIpwdrXmMWaNmkIwtTfr2Xz3HRt7qLx1sz3GywQ9m2uX6smA4fqP_LEZhQdnF4sTeCzuQEFuqkOET0RYTcNKIcIyjeR2cHSFxmBVVbRSSte2ovkdnNuYxX_RJ9kJqlDDaMx_3VerCwxjc66GEtG7Hz3HFJxt740bJbGI4NMjNXA5X6lfL5fjMoJRJBOZfDVeqzDXD1-GQszQ5wY03ey6uJ6KQBPkZmp9aXx8AXxdxztggZRSCOPV6QNp6-ucbxHJWND2kOpiN6F15lRxzHPfSer7qFo5D_WC0)
+
+### Frontend Project Structure (`/frontend`)
+
+This outlines the key directories within the Next.js application, focusing on the `src` folder where the main application logic resides.
+
+-   `src/`
+    -   `app/`: Core of the Next.js App Router.
+        -   `api/`: Contains backend API routes (BFF).
+            -   `chat/route.ts`: Handles AI chat requests, orchestrates prompt generation, and calls the LLM.
+            -   `execute/route.ts`: Acts as a proxy to the Piston API for secure code execution.
+        -   `(main)/`: A route group for the primary application UI.
+            -   `page.tsx`: The main page component that assembles the editor, chat, and terminal layout.
+            -   `layout.tsx`: The root layout for the application.
+        -   `globals.css`: Global styles for the application.
+        -   `layout.tsx`: The root layout component for the entire app.
+
+    -   `components/`: Contains all reusable React components.
+        -   `chat/`: Components related to the AI chat panel.
+            -   `ChatInterface.tsx`: The main chat component managing user input and displaying messages.
+        -   `editor/`: Components related to the code editor.
+            -   `Editor.tsx`: The Monaco Editor wrapper component.
+        -   `problem/`: Components for displaying the coding problem.
+            -   `MarkdownPanel.tsx`: Renders the problem description from a Markdown file and includes the problem selector dropdown.
+        -   `terminal/`: Components for the output terminal.
+            -   `Terminal.tsx`: Displays formatted output from code execution.
+        -   `ui/`: Generic, reusable UI elements (e.g., buttons, inputs from shadcn/ui).
+
+    -   `lib/`: Contains helper functions, services, and state management logic.
+        -   `config/`: Application configuration files.
+            -   `problems.ts`: Defines the coding problems, including their ID, title, difficulty, and boilerplate code.
+            -   `prompts.ts`: Stores the system prompts for the AI tutor based on different help levels.
+        -   `services/`: Modules for interacting with external or backend services.
+            -   `languageServerService.ts`: Manages the WebSocket connection to the Java Language Server.
+            -   `tutorService.ts`: Contains logic to determine the appropriate AI help level based on user input.
+        -   `stores/`: Zustand state management stores.
+            -   `chatStore.ts`: Manages the state for the chat interface.
+            -   `editorStore.ts`: Manages the state for the editor and terminal.
+            -   `problemStore.ts`: Manages the currently selected problem.
+
+    -   `types/`: Contains shared TypeScript type definitions used across the application (e.g., `api.ts`, `code.ts`).
 
 The diagram shows the main components:
 
