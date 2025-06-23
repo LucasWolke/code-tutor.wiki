@@ -9,6 +9,7 @@ This diagram outlines the simplified architecture of the Code Tutor application.
 ### Frontend Project Structure (`/frontend`)
 
 This outlines the key directories within the Next.js application, focusing on the `src` folder where the main application logic resides.
+Example files are listed for each folder, but not every file is included.
 
 -   `src/`
     -   `app/`: Core of the Next.js App Router.
@@ -48,8 +49,8 @@ This outlines the key directories within the Next.js application, focusing on th
 
 The diagram shows the main components:
 
-1.  **Frontend (Next.js)**: Runs in the browser, includes the Monaco Editor, Terminal, AI Chat, and the AI generation API route.
+1.  **Frontend (Next.js)**: Runs in the browser, includes the Monaco Editor, Terminal, AI Chat and Problem description.
 2.  **Backend Services**:
-    - **Code Execution Service (Node.js)**: Handles running Java code via Docker.
-    - **Language Server Service (Node.js + JDT LS)**: Provides Java language features (like autocomplete and diagnostics) to the editor via a WebSocket proxy.
-3.  **External Services**: Currently uses the Gemini API for AI features.
+    - **Code Execution Service (Piston)**: Handles running Java code via [Piston](https://github.com/engineer-man/piston).
+    - **Language Server Service (Node.js + JDT LS)**: Provides Java language features (like autocomplete) to the editor via a WebSocket.
+3.  **External Services**: Currently uses the Gemini/OpenAI API for AI features.
