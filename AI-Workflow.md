@@ -39,11 +39,13 @@ We also use the evaluator-optimizer workflow, one LLM call (Tutor) generates a r
 
 ### Tutor LLms
 
+0. **Unrelated** - The user is asking questions not related to programming.
 1. **Motivational Help** — Encouragement without technical content.
 2. **Feedback Help** — Validating or correcting methods without new hints.
 3. **General Strategic Help** — Broad guidance on strategies and approaches.
 4. **Content-Oriented Strategic Help** — General hints about common solutions or methods.
 5. **Contextual Help** — Problem-specific nudges without full solutions.
+6. **Finished** - All test cases pass - user gets feedback on their solution and is congratulated.
 
 Find the exact prompts in this [file](https://github.com/LucasWolke/code-tutor/blob/main/frontend/src/lib/langchain/prompts.ts).
 
